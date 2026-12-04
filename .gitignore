@@ -1,0 +1,5 @@
+api_password.txt
+venv/
+*.log
+*.out
+__pycache__/
